@@ -1,5 +1,8 @@
-## Frontend
-Framework - Svelte 
+## Non-functional requirements on the Client layer
 
-## Backend
-Framework - Sveltekit
+### Browser support
+
+- Safari
+- Chrome
+- Firefox
+- Edge
