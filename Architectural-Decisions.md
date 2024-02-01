@@ -1,5 +1,5 @@
-# Frontend
+## Frontend
 Framework - Svelte 
 
-# Backend
+## Backend
 Framework - Sveltekit
