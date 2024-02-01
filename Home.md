@@ -1,2 +1,2 @@
 Welcome to the RecruitmentApplication wiki!
-Feel free to browse the pages concerning the projects architecture.
+[Architectural-Decisions](https://github.com/Abbasalubeid/RecruitmentApplication/wiki/Architectural-Decisions)
