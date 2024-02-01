@@ -2,7 +2,7 @@
 
 ### Build tool
 
-NPM
+npm
  
 ### Version control
 
