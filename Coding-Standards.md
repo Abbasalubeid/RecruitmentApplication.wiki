@@ -14,8 +14,8 @@ One page will consist of different reusable UI components stacked over each othe
 
 - All data entered by a user will be validated.
 - Validation code will be defined once and reused throughout the application.
-- The view layer manages basic validations to ensure that data types and formats are correct, such as numeric values and email formats.
-- The model layer is responsible for validations involving business logic or database interactions, such as verifying user credentials.
+- The view layer will manage basic validations to ensure that data types and formats are correct, such as numeric values and email formats.
+- The model layer will be responsible for validations involving business logic or database interactions, such as verifying user credentials.
 - Client-side validation will be implemented to eliminate unnecessary requests to the server.
 - Server-side validation will also be implemented since the client is not trustworthy.
 
