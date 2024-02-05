@@ -1,1 +1,1 @@
-Support us by "swish"
+ 
