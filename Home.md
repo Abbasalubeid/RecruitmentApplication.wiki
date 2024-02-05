@@ -2,6 +2,6 @@ This page consists of documented decisions taken before the development of this 
 
 - [Tools](https://github.com/Abbasalubeid/RecruitmentApplication/wiki/Tools)
 
-- [Architecture type and design pattern](https://github.com/Abbasalubeid/RecruitmentApplication/wiki/Architecture)
+- [Architecture type and design pattern](https://github.com/Abbasalubeid/RecruitmentApplication/wiki/Architecture-Type-and-Design-Pattern)
 
-- [Coding Standards](https://github.com/Abbasalubeid/RecruitmentApplication/wiki/Coding Standards)
+- [Coding Standards](https://github.com/Abbasalubeid/RecruitmentApplication/wiki/Coding-Standards)
