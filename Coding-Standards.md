@@ -6,11 +6,11 @@
 - All functions will be commented.
 - Parts of code that are hard to understand intuitively will be commented.
 
-## Composite views
+### Composite views
 
 One page will consist of different reusable UI components stacked over each other. This is to avoid duplicated code which is common for views that share common elements.
 
-## Validation
+### Validation
 
 - All data entered by a user will be validated.
 - Validation code will be defined once and reused throughout the application.
@@ -19,9 +19,9 @@ One page will consist of different reusable UI components stacked over each othe
 - Client-side validation will be implemented to eliminate unnecessary requests to the server.
 - Server-side validation will also be implemented since the client is not trustworthy.
 
-## Error Handling
+### Error Handling
 
-- Global and reused error handlers.
-- The UI will not have system errors, instead it will display user-friendly messages for front-end errors.
+- Global and reusable error handlers.
+- The UI will not have system errors, instead, it will display user-friendly messages for front-end errors.
 - Errors will be thrown with correct status codes and clear messages.
 - Errors will be logged for backend analysis.
