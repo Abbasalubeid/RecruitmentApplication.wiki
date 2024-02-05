@@ -22,6 +22,6 @@ One page will consist of different reusable UI components stacked over each othe
 ### Error Handling
 
 - Global and reusable error handlers.
-- The UI will not have system errors, instead, it will display user-friendly messages for front-end errors.
+- The UI will not show system errors, instead, it will display user-friendly messages for front-end errors.
 - Errors will be thrown with correct status codes and clear messages.
 - Errors will be logged for backend analysis.
