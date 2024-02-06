@@ -30,6 +30,10 @@ The group members use Git and GitHub for version control and code collaboration.
 - [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 - [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
+## Database
+
+- [PostgreSQL](https://www.postgresql.org) with [Prisma](https://www.prisma.io) as the Object Relational Mapping (ORM) tool.
+
 ## Frameworks and libraries
 
 - [SvelteKit](https://kit.svelte.dev) 
