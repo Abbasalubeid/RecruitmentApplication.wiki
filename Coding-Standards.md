@@ -2,6 +2,7 @@
 
 - The group members will use Prettier as a code formatter and Eslint as a static analyser.
 - camelCase for function and variable naming.
+- PascalCase for class naming.
 - A function will not do more than one thing.
 - All functions will be commented.
 - Parts of code that are hard to understand intuitively will be commented.
